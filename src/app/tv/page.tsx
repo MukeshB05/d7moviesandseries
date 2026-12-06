@@ -200,3 +200,5 @@ export default function TVShowsPage() {
     </div>
   );
 }
+
+export const runtime = 'edge';
