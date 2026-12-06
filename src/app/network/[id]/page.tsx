@@ -38,3 +38,5 @@ export default async function NetworkPage({ params }: NetworkPageProps) {
     </div>
   );
 }
+
+export const runtime = 'edge';
