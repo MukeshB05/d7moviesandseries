@@ -45,3 +45,5 @@ export default async function GenrePage({ params }: GenrePageProps) {
     </div>
   );
 }
+
+export const runtime = 'edge';
