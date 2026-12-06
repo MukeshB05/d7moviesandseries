@@ -12,19 +12,14 @@ export function Footer() {
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             {/* Left - Logo and Description */}
             <div className="flex flex-col items-center md:items-start gap-3">
-              <Link href="/" className="flex items-center gap-2">
-                <div className="w-9 h-9 rounded-full overflow-hidden ring-2 ring-primary/30">
-                  <Image
-                    src="/logo.png"
-                    alt={site_name}
-                    width={76}
-                    height={76}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <span className="text-xl font-bold bg-gradient-to-r from-primary to-red-400 bg-clip-text text-transparent">
-                  {site_name}
-                </span>
+              <Link href="/" className="flex items-center">
+                <Image
+                  src="/logo-wordmark.png"
+                  alt={site_name}
+                  width={240}
+                  height={80}
+                  className="h-14 w-auto object-contain"
+                />
               </Link>
               <p className="text-white/40 text-sm text-center md:text-left max-w-xs">
                 Your destination for discovering movies and TV shows.
@@ -35,7 +30,7 @@ export function Footer() {
             <div className="flex flex-col items-center md:items-end gap-3">
               <div className="flex items-center gap-1 text-sm text-white/50">
                 <span>Create</span>
-                <span className="text-red-500">📝</span>
+                <span className="text-red-500">馃摑</span>
                 <span>by</span>
                 <span className="text-white font-medium">Mukesh</span>
               </div>
