@@ -138,8 +138,12 @@ export function StreamingSection({
   }, [mediaType]);
 
   // Default to "Main 1" server, or fallback to the first available
-  const defaultServer = useMemo(() => {
-    return servers.find(s => s.label === 'Main 1') || servers[0];
+  const defaultServer = useMemo<Server>(() => {
+    return (
+      servers.find(s => s.label === 'Main 1') ||
+      servers[0] ||
+      { name: 'none', label: 'No server', imdbSupported: false, tmdbSupported: false, moviePattern: '', tvPattern: '' }
+    );
   }, [servers]);
 
   const [activeServer, setActiveServer] = useState<Server>(defaultServer);
@@ -778,6 +782,8 @@ export function StreamingSection({
     };
   }, [isPlaying, flushProgress]);
 
+  const shouldScrollToPlayerRef = useRef(false);
+
   const handlePlayClick = () => {
     if (!isReleased) return;
     shouldScrollToPlayerRef.current = true;
@@ -802,8 +808,6 @@ export function StreamingSection({
       playerContainerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }, 120);
   }, [isReleased, selectedSeason, selectedEpisode, activeServer, updateUrlParams, flushProgress]);
-
-  const shouldScrollToPlayerRef = useRef(false);
 
   useEffect(() => {
     if (shouldScrollToPlayerRef.current && isPlaying && playerContainerRef.current) {
@@ -1044,7 +1048,8 @@ export function StreamingSection({
           >
             <IconMovie className="w-5 h-5" />
             <span>Trailer</span>
-          </Link>          <MediaActions mediaType={mediaType} mediaId={mediaId} />
+          </Link>
+          <MediaActions mediaType={mediaType} mediaId={mediaId} />
         </div>
       </div>
 
