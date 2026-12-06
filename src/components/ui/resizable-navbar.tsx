@@ -228,17 +228,13 @@ interface NavbarLogoProps {
 
 export const NavbarLogo = ({ className }: NavbarLogoProps) => {
   return (
-    <Link href="/" className={cn('flex items-center gap-2', className)}>
-      <div className="relative h-10 w-10 overflow-hidden rounded-full border-2 border-primary/50">
-        <img
-          src="/logo.png"
-          alt={site_name}
-          className="h-full w-full object-cover"
-        />
-      </div>
-      <span className="text-x font-bold bg-gradient-to-r from-primary to-red-400 bg-clip-text text-transparent">
-        {site_name}
-      </span>
+    <Link href="/" className={cn('flex items-center', className)}>
+      <img
+        src="/logo-wordmark.png"
+        alt={site_name}
+        className="h-10 w-auto object-contain"
+        draggable={false}
+      />
     </Link>
   );
 };
