@@ -201,3 +201,5 @@ export default function MoviesPage() {
     </SplashProvider>
   );
 }
+
+export const runtime = 'edge';
