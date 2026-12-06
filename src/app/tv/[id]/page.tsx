@@ -252,3 +252,5 @@ export default async function TVShowPage({ params }: TVShowPageProps) {
     </div>
   );
 }
+
+export const runtime = 'edge';
