@@ -5,127 +5,73 @@
       "label": "Main 1",
       "imdbSupported": false,
       "tmdbSupported": true,
-      "moviePattern": "https://embed.vidrift.net/embed/movie/{tmdbId}",
-      "tvPattern": "https://embed.vidrift.net/embed/tv/{tmdbId}/{season}/{episode}",
+      "moviePattern": "https://embed.vidrift.net/embed/movie/{tmdbId}?brandLogo=https%3A%2F%2Foneflixx.pages.dev%2Ffavicon.png&poster=https%3A%2F%2Foneflixx.pages.dev%2Ffavicon.png&watermark=1&hide=pip,cast&download=1",
+      "tvPattern": "https://embed.vidrift.net/embed/tv/{tmdbId}/{season}/{episode}?brandLogo=https%3A%2F%2Foneflixx.pages.dev%2Ffavicon.png&poster=https%3A%2F%2Foneflixx.pages.dev%2Ffavicon.png&watermark=1&hide=pip,cast&download=1",
       "active": true
     },
     {
-      "name": "Dreamly",
-      "label": "Nila",
+      "name": "vidly",
+      "label": "Main 2",
       "imdbSupported": false,
       "tmdbSupported": true,
-      "moviePattern": "https://videoply.pages.dev/index2/movie/{tmdbId}",
-      "tvPattern": "https://videoply.pages.dev/index2/tv/{tmdbId}/S{season}/E{episode}",
-      "active": true
-    },
-    {
-      "name": "Ovidads",
-      "label": "Ovidads (Adfree)",
-      "imdbSupported": true,
-      "tmdbSupported": true,
-      "moviePattern": "https://0vidads.top/embed/movie/{tmdbId}",
-      "tvPattern": "https://0vidads.top/embed/tv/{tmdbId}/{ss}/{ee}",
-      "active": true
-    },
-    {
-      "name": "nxshascreenscape",
-      "label": "Nxsha",
-      "imdbSupported": false,
-      "tmdbSupported": true,
-      "moviePattern": "https://web.screenscape.fun/embed?type=movie&lan=eng&tmdb={tmdbId}",
-      "tvPattern": "https://web.screenscape.fun/embed?type=tv&lan=eng&tmdb={tmdbId}&s={season}&e={episode}",
-      "active": true
-    },
-    {
-      "name": "primesrc",
-      "label": "PrimeSRC",
-      "imdbSupported": false,
-      "tmdbSupported": true,
-      "moviePattern": "https://primesrc.me/embed/movie?tmdb={tmdbId}",
-      "tvPattern": "https://primesrc.me/embed/tv?tmdb={tmdbId}&season={season}&episode={episode}",
-      "active": true
-    },
-    {
-      "name": "pvrplay",
-      "label": "PVRPlay",
-      "imdbSupported": false,
-      "tmdbSupported": true,
-      "moviePattern": "https://pvrplay.online/watch/movie/{tmdbId}",
-      "tvPattern": "https://pvrplay.online/watch/tv/{tmdbId}/{s}/{e}",
-      "active": true
-    },
-    {
-      "name": "vidrock",
-      "label": "VidRock",
-      "imdbSupported": false,
-      "tmdbSupported": true,
-      "moviePattern": "https://vidrock.net/embed/movie/{tmdbId}",
-      "tvPattern": "https://vidrock.net/embed/tv/{tmdbId}&season={s}&episode={e}",
-      "active": true
-    },
-    {
-      "name": "cinemoos",
-      "label": "CinemaOS",
-      "imdbSupported": false,
-      "tmdbSupported": true,
-      "moviePattern": "https://cinemaos.tech/movie/watch/{tmdbId}?autoplay=true",
-      "tvPattern": "https://cinemaos.tech/tv/watch/{tmdbId}?season={s}&episode={e}?autoplay=true&embed=true",
-      "active": true
-    },
-    {
-      "name": "viduki",
-      "label": "Viduki",
-      "imdbSupported": false,
-      "tmdbSupported": true,
-      "moviePattern": "https://www.viduki.net/1/movie/{tmdbId}",
-      "tvPattern": "https://www.viduki.net/1/tv/{tmdbId}/{season}/{episode}?color=FF0000",
+      "moviePattern": "https://vidly.pro/movie/{tmdbId}?color=ff0000&autoplay=1&audioPicker=1&preview=1",
+      "tvPattern": "https://vidly.pro/tv/{tmdbId}/{season}/{episode}?color=ff0000&autoplay=1&audioPicker=1&preview=1",
       "active": true
     },
     {
       "name": "vidy",
-      "label": "Vidy",
+      "label": "Main 3",
       "imdbSupported": false,
       "tmdbSupported": true,
-      "moviePattern": "https://vidy.st/movie/{tmdbId}?color=FF0000&overlay=true",
-      "tvPattern": "https://vidy.st/tv/{tmdbId}/{season}/{episode}?color=FF0000&overlay=true",
+      "moviePattern": "https://vidy.st/movie/{tmdbId}?color=FF0000&autoplay=true",
+      "tvPattern": "https://www.vidy.st/tv/{tmdbId}/{season}/{episode}?color=DC2626&nextEpisode=true&episodeSelector=true&autoplayNextEpisode=true&autoplay=true",
       "animePattern": "https://www.vidy.st/anime/{anilistId}/{episode}",
       "active": true
     },
     {
-      "name": "vidfast",
-      "label": "VidFast",
-      "imdbSupported": true,
+      "name": "vidbolt",
+      "label": "Main 4",
+      "imdbSupported": false,
       "tmdbSupported": true,
-      "moviePattern": "https://vidfast.pro/movie/{tmdbId}?autoPlay=true&title=true&poster=true&theme=FF0000",
-      "tvPattern": "https://vidfast.pro/tv/{tmdbId}/{season}/{episode}?autoPlay=true&title=true&poster=true&theme=FF0000&nextButton=true&autoNext=true",
+      "moviePattern": "https://vidbolt.xyz/movie/{tmdbId}",
+      "tvPattern": "https://vidbolt.xyz/tv/{tmdbId}/{season}/{episode}",
       "active": true
     },
     {
+      "name": "viduki_1",
+      "label": "Main 5",
+      "imdbSupported": false,
+      "tmdbSupported": true,
+      "moviePattern": "https://www.viduki.net/1/movie/{tmdbId}?color=FF0000",
+      "tvPattern": "https://www.viduki.net/1/tv/{tmdbId}/{season}/{episode}?color=FF0000",
+      "active": true
+    },
+    {
+      "name": "vidfast",
+      "label": "Main 6",
+      "imdbSupported": true,
+      "tmdbSupported": true,
+      "moviePattern": "https://vidfast.vc/movie/{tmdbId}?autoPlay=true&title=true&poster=true&theme=FF0000",
+      "tvPattern": "https://vidfast.vc/tv/{tmdbId}/{season}/{episode}?autoPlay=true&title=true&poster=true&theme=FF0000&nextButton=true&autoNext=true",
+      "active": false
+    },
+    {
       "name": "vidlink",
-      "label": "VidLink",
+      "label": "Main 7",
       "imdbSupported": false,
       "tmdbSupported": true,
       "moviePattern": "https://vidlink.pro/movie/{tmdbId}?primaryColor=FF0000&secondaryColor=a2a2a2&iconColor=eefdec&icons=default&player=jw&title=true&poster=true&autoplay=true&nextbutton=false",
       "tvPattern": "https://vidlink.pro/tv/{tmdbId}/{season}/{episode}?primaryColor=FF0000&secondaryColor=a2a2a2&iconColor=eefdec&icons=default&player=jw&title=true&poster=true&autoplay=true&nextbutton=false",
-      "active": true
-    },
-    {
-      "name": "vidEasy",
-      "label": "Videasy",
-      "imdbSupported": false,
-      "tmdbSupported": true,
-      "moviePattern": "https://player.videasy.to/movie/{tmdbId}",
-      "tvPattern": "https://player.videasy.to/tv/{tmdbId}/{season}/{episode}?nextEpisode=true&autoplayNextEpisode=true&episodeSelector=true",
-      "active": true
+      "active": false
     },
     {
       "name": "vidzee",
-      "label": "VidZee",
+      "label": "Main 9",
       "imdbSupported": false,
       "tmdbSupported": true,
       "moviePattern": "https://player.vidzee.wtf/embed/movie/{tmdbId}?color=FF0000",
       "tvPattern": "https://player.vidzee.wtf/embed/tv/{tmdbId}/{season}/{episode}?color=FF0000",
-      "active": true
+      "active": false
     },
     {
       "name": "viduki_2",
@@ -134,25 +80,16 @@
       "tmdbSupported": true,
       "moviePattern": "https://www.viduki.net/2/movie/{tmdbId}?color=FF0000",
       "tvPattern": "https://www.viduki.net/2/tv/{tmdbId}/{season}/{episode}?color=FF0000",
-      "active": true
+      "active": false
     },
     {
-      "name": "yout",
-      "label": "YouTube",
+      "name": "vidsrc_wtf_1",
+      "label": "Main 2",
       "imdbSupported": true,
       "tmdbSupported": true,
-      "moviePattern": "https://movieplay1.pages.dev/movie/{tmdbId}",
-      "tvPattern": "https://movieplay1.pages.dev/tv/{tmdbId}/{season}/{episode}",
-      "active": true
-    },
-    {
-      "name": "Ovidads",
-      "label": "Ovidads",
-      "imdbSupported": true,
-      "tmdbSupported": true,
-      "moviePattern": "https://0vidads.top/embed/movie/{tmdbId}",
-      "tvPattern": "https://0vidads.top/embed/tv/{tmdbId}/{ss}/{ee}",
-      "active": false 
+      "moviePattern": "https://www.vidsrc.wtf/api/1/movie/?color=FF0000&id={tmdbId}",
+      "tvPattern": "https://www.vidsrc.wtf/api/1/tv/?color=FF0000&id={tmdbId}&s={season}&e={episode}",
+      "active": false
     },
     {
       "name": "vidup",
@@ -206,24 +143,24 @@
       "tmdbSupported": true,
       "moviePattern": "https://www.vidsrc.wtf/api/2/movie/?color=FF0000&id={tmdbId}",
       "tvPattern": "https://www.vidsrc.wtf/api/2/tv/?color=FF0000&id={tmdbId}&s={season}&e={episode}",
-      "active": false
-    },
-    {
-      "name": "screenscape",
-      "label": "MULTI LANGUAGE 2",
-      "imdbSupported": true,
-      "tmdbSupported": true,
-      "moviePattern": "https://flix.screenscape.me/embed?type=movie&lan=eng&tmdb={tmdbId}",
-      "tvPattern": "https://flix.screenscape.me/embed?type=tv&lan=eng&tmdb={tmdbId}&s={season}&e={episode}",
-      "active": false
+      "active": true
     },
     {
       "name": "nxsha",
-      "label": "MULTI LANGUAGE 3",
+      "label": "MULTI LANGUAGE 2",
       "imdbSupported": true,
       "tmdbSupported": true,
       "moviePattern": "https://nxsha.space/embed/movie/{tmdbId}",
       "tvPattern": "https://nxsha.space/embed/tv/{tmdbId}/{season}/{episode}",
+      "active": true
+    },
+    {
+      "name": "screenscape",
+      "label": "MULTI LANGUAGE 3",
+      "imdbSupported": true,
+      "tmdbSupported": true,
+      "moviePattern": "https://flix.screenscape.me/embed?type=movie&lan=eng&tmdb={tmdbId}",
+      "tvPattern": "https://flix.screenscape.me/embed?type=tv&lan=eng&tmdb={tmdbId}&s={season}&e={episode}",
       "active": false
     },
     {
@@ -236,39 +173,12 @@
       "active": false
     },
     {
-      "name": "vidout",
-      "label": "MULTI LANGUAGE 5",
-      "imdbSupported": false,
-      "tmdbSupported": true,
-      "moviePattern": "https://watchout-player.netlify.app/movie/{tmdbId}",
-      "tvPattern": "https://watchout-player.netlify.app/tv/{tmdbId}/S{season}/E{episode}",
-      "active": false
-    },
-    {
       "name": "iqsmartgames",
       "label": "DOWNLOAD SERVERS",
       "imdbSupported": true,
       "tmdbSupported": true,
       "tvPattern": "https://streams.iqsmartgames.com/embed/tv/{tmdbId}/{season}/{episode}?key=e11a7debaaa4f5d25b671706ffe4d2acb56efbd4",
       "moviePattern": "https://streams.iqsmartgames.com/embed/movie/{imdbId}?key=e11a7debaaa4f5d25b671706ffe4d2acb56efbd4",
-      "active": false
-    },
-    {
-      "name": "vidstorm",
-      "label": "DOWNLOAD SERVERS 2",
-      "imdbSupported": true,
-      "tmdbSupported": true,
-      "moviePattern": "https://vidstorm.ru/movie/{tmdbId}",
-      "tvPattern": "https://vidstorm.ru/tv/{tmdbId}/{season}/{episode}",
-      "active": false
-    },
-    {
-      "name": "2embed",
-      "label": "DOWNLOAD SERVERS 3",
-      "imdbSupported": true,
-      "tmdbSupported": true,
-      "moviePattern": "https://www.2embed.cc/embed/{tmdbId}",
-      "tvPattern": "https://www.2embed.cc/embedtv/{tmdbId}&s={season}&e={episode}",
       "active": false
     },
     {
