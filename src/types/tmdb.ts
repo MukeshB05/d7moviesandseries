@@ -59,6 +59,12 @@ export interface MovieDetails extends Movie {
   credits?: { cast: Cast[] };
   similar?: { results: Movie[] };
   recommendations?: { results: Movie[] };
+  images?: {
+    logos?: Array<{
+      file_path: string;
+      iso_639_1: string | null;
+    }>;
+  };
 }
 
 export interface Season {
@@ -69,6 +75,30 @@ export interface Season {
   poster_path: string | null;
   air_date: string | null;
   overview: string;
+}
+
+export interface Episode {
+  id: number;
+  name: string;
+  overview: string;
+  vote_average: number;
+  vote_count: number;
+  air_date: string | null;
+  episode_number: number;
+  season_number: number;
+  still_path: string | null;
+  runtime: number | null;
+}
+
+export interface SeasonDetails {
+  _id?: string;
+  id: number;
+  name: string;
+  overview: string;
+  poster_path: string | null;
+  season_number: number;
+  air_date: string | null;
+  episodes: Episode[];
 }
 
 export interface TVShowDetails extends TVShow {
@@ -84,6 +114,12 @@ export interface TVShowDetails extends TVShow {
   credits?: { cast: Cast[] };
   similar?: { results: TVShow[] };
   recommendations?: { results: TVShow[] };
+  images?: {
+    logos?: Array<{
+      file_path: string;
+      iso_639_1: string | null;
+    }>;
+  };
 }
 
 export interface TMDBResponse<T> {
