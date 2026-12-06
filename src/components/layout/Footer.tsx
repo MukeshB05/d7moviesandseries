@@ -30,7 +30,7 @@ export function Footer() {
             <div className="flex flex-col items-center md:items-end gap-3">
               <div className="flex items-center gap-1 text-sm text-white/50">
                 <span>Create</span>
-                <span className="text-red-500">馃摑</span>
+                <span className="text-red-500">📝</span>
                 <span>by</span>
                 <span className="text-white font-medium">Mukesh</span>
               </div>
