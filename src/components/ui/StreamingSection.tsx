@@ -10,7 +10,7 @@ import { WatchProvidersSection } from './WatchProvidersSection';
 import { WatchProviderCountry, Episode } from '@/types/tmdb';
 import { getImageUrl } from '@/lib/tmdb';
 import { formatDate, formatRuntime, isContentReleased } from '@/lib/utils';
-import serversData from '../../../tmdb.json';
+import serversData from '../../../servers.json';
 import { site_name } from '../../../config.js';
 
 interface Server {
