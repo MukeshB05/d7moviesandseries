@@ -1,8 +1,17 @@
 {
   "servers": [
     {
-      "name": "Dreamly",
+      "name": "vidrift",
       "label": "Main 1",
+      "imdbSupported": false,
+      "tmdbSupported": true,
+      "moviePattern": "https://embed.vidrift.net/embed/movie/{tmdbId}?brandLogo=https%3A%2F%2Fdreamly7.pages.dev%2Ffavicon.png&poster=https%3A%2F%2Fdreamly7.pages.dev%2Ffavicon.png&watermark=1&hide=pip,cast&download=1",
+      "tvPattern": "https://embed.vidrift.net/embed/tv/{tmdbId}/{season}/{episode}?brandLogo=https%3A%2F%2Fdreamly7.pages.dev%2Ffavicon.png&poster=https%3A%2F%2Fdreamly7.pages.dev%2Ffavicon.png&watermark=1&hide=pip,cast&download=1",
+      "active": true
+    },
+    {
+      "name": "Dreamly",
+      "label": "Main 2",
       "imdbSupported": false,
       "tmdbSupported": true,
       "moviePattern": "https://videoply.pages.dev/index2/movie/{tmdbId}",
