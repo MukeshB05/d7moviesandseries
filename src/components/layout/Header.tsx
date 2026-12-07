@@ -12,7 +12,7 @@ import {
   NavbarLogo,
   MobileNavHeader,
 } from '@/components/ui/resizable-navbar';
-import { IconSearch, IconX, IconUser, IconLogout, IconList, IconMovie, IconDeviceTv } from '@tabler/icons-react';
+import { IconSearch, IconX, IconUser, IconLogout, IconList, IconMovie, IconDeviceTv, IconCategory } from '@tabler/icons-react';
 import { getImageUrl } from '@/lib/tmdb';
 import {
   getSearchHistory,
