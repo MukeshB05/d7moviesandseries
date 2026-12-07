@@ -20,9 +20,13 @@ export function Footer() {
                   height={80}
                   className="h-14 w-auto object-contain"
                 />
+              </div>
+                <span className="text-xl font-bold bg-gradient-to-r from-primary to-red-400 bg-clip-text text-transparent">
+                  {site_name}
+                </span>
               </Link>
-              <p className="text-white/40 text-sm text-center md:text-left max-w-xs">
-                Your destination for discovering movies and TV shows.
+              <p className="text-white/40 text-sm text-center md:text-left max-w-sm">
+                Stream and discover the latest movies, popular TV shows, and trending web series online on {site_brand}.
               </p>
             </div>
 
