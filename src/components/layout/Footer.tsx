@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { IconBrandGithub, IconHeart } from '@tabler/icons-react';
-import { site_name } from '../../../config.js';
+import { site_name, site_brand } from '../../../config.js';
 import { DownloadButton } from './DownloadButton';
 
 export function Footer() {
