@@ -38,8 +38,8 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Bottom - Powered by TMDB */}
-          <div className="flex items-center justify-center mt-8 pt-6 border-t border-white/5">
+          {/* Bottom - Powered by TMDB & Disclaimer */}
+          <div className="flex flex-col items-center justify-center gap-3 pt-6 border-t border-white/5 text-center">
             <div className="flex items-center gap-3 text-white/30 text-xs">
               <span>Powered by</span>
               <a
@@ -49,11 +49,11 @@ export function Footer() {
                 className="text-white/50 hover:text-white transition-colors"
               >
                 <img
-                    src='/tmdb.svg'
-                    alt="The Movie Database"
-                    className="h-3 md:h-4 w-auto"
-                    draggable={false}
-                  />
+                  src="/tmdb.svg"
+                  alt="The Movie Database"
+                  className="h-3 md:h-4 w-auto"
+                  draggable={false}
+                />
               </a>
             </div>
             <p className="text-white/30 text-[11px] sm:text-xs leading-relaxed max-w-2xl">
