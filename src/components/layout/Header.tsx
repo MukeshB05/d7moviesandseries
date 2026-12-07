@@ -24,6 +24,7 @@ import { useAuth } from '@/contexts/AuthContext';
 const navItems = [
   { name: 'Movies', link: '/' },
   { name: 'TV Shows', link: '/tv' },
+  { name: 'Categories', link: '/categories' },
   { name: 'My List', link: '/my-list'}
 ];
 
@@ -88,6 +89,9 @@ export function Header() {
     }
     if (href === '/tv') {
       return pathname === '/tv' || pathname.startsWith('/tv/') || pathname.startsWith('/network');
+    }
+    if (href === '/categories') {
+      return pathname.startsWith('/categories');
     }
     return pathname === href || pathname.startsWith(href + '/');
   };
@@ -489,6 +493,14 @@ export function Header() {
               }`}
             >
               <IconDeviceTv className="w-5 h-5" />
+            </Link>
+            <Link
+              href="/categories"
+              className={`flex items-center justify-center w-9 h-9 rounded-full transition-colors ${
+                isActive('/categories') ? 'bg-primary/20 text-primary' : 'bg-white/10 hover:bg-white/20 text-white/70 hover:text-white'
+              }`}
+            >
+              <IconCategory className="w-5 h-5" />
             </Link>
             <Link
               href="/my-list"
