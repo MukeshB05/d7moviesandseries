@@ -115,22 +115,13 @@ export default function LoginPage() {
             transition={{ delay: 0.2, duration: 0.5 }}
             className="flex justify-center mb-8"
           >
-            <div className="relative">
-              <div className="w-20 h-20 rounded-full border-2 border-primary/50 overflow-hidden">
-                <Image
-                  src="/logo.png"
-                  alt={site_name}
-                  width={80}
-                  height={80}
-                  className="object-cover"
-                />
-              </div>
-              <motion.div
-                className="absolute inset-0 rounded-full border-2 border-primary"
-                animate={{ scale: [1, 1.2, 1], opacity: [1, 0, 1] }}
-                transition={{ duration: 2, repeat: Infinity }}
-              />
-            </div>
+            <Image
+              src="/logo-wordmark.png"
+              alt={site_name}
+              width={240}
+              height={80}
+              className="h-16 w-auto object-contain"
+            />
           </motion.div>
 
           {/* Title */}
