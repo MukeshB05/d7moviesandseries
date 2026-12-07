@@ -56,6 +56,9 @@ export function Footer() {
                   />
               </a>
             </div>
+            <p className="text-white/30 text-[11px] sm:text-xs leading-relaxed max-w-2xl">
+              Disclaimer: This product uses the TMDB API but is not endorsed or certified by TMDB. {site_brand} does not host, upload, or store any content on its servers — we only aggregate publicly available metadata and third-party links.
+            </p>
           </div>
         </div>
       </div>
