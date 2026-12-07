@@ -232,7 +232,7 @@ export const NavbarLogo = ({ className }: NavbarLogoProps) => {
       <img
         src="/logo-wordmark.png"
         alt={site_name}
-        className="h-10 w-auto object-contain"
+        className="h-7 sm:h-8 md:h-10 w-auto object-contain"
         draggable={false}
       />
     </Link>
